@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: black;
+    color: wheat;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+
+    border: 2px solid gray;
+    border-radius: 7px;
+    padding: 7px 20px;
+    margin-top: 20px;
+
+}
+
+.form input {
+    font-family: "Open Sans", sans-serif;
+    color: wheat;
+    background-color: rgba(238, 237, 235, 0.264);
+    border: none;
+    border-radius: 15px;
+    margin-left: 10px;
+    margin-bottom: 2px;
+    padding: 5px 30px;
+}
+
+.form button {
+    font-family: "Open Sans", sans-serif;
+    color: wheat;
+    border: none;
+    background-color: rgba(238, 237, 235, 0.264);
+    border-radius: 15px;
+    margin-left: 10px;
+    margin-bottom: 2px;
+    padding: 5px 10px;
+}
+
+
+
+.form label {
+    font-size: 1.25rem;
+}
+
+.canvas {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.canvas .details {
+    text-align: center;
+}
+
+.canvas .pic img {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+@media only screen and (max-width:600px) {
+    .form {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 20px;
+    }
+
+    form {
+        display: flex;
+        /* flex-direction: column; */
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+}
